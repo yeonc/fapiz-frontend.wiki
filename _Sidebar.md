@@ -1,7 +1,7 @@
 <h1>👕 패피즈 (Fapiz)</h1>
 <a href="https://github.com/yeonc/fapiz-frontend/wiki">Home</a>
 
-<a href="#">개발기를 하나의 글로 보시려면 (velog)</a>
+<a href="https://velog.io/@yeonc/fapiz-retrospective">개발기를 하나의 글로 보시려면 (velog)</a>
 
 <h2>🖥 패피즈 개발 이야기</h2>
 <ul>
